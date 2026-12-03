@@ -35,5 +35,5 @@ chmod 640 "$backup_file" "$backup_file.sha256"
 find "$backup_dir" -type f -name 'adguard-full-*.tar.gz' -mtime +56 -delete
 find "$backup_dir" -type f -name 'adguard-full-*.tar.gz.sha256' -mtime +56 -delete
 
-echo "Verified backup created: $backup_file"
+echo "Backup created: $backup_file"
 ```
