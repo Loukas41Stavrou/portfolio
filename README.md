@@ -1,6 +1,6 @@
 # Loukas Stavrou
 
-I study Computer Science at Radboud University. These are projects I've worked on at home, for my vehicle preorder business in Cyprus, and at university.
+I study Computer Science at Radboud University. These are projects I've worked on at home, for my vehicle importing business in Cyprus, and at university.
 
 ## [Ubuntu home lab](ubuntu-homelab/README.md)
 
