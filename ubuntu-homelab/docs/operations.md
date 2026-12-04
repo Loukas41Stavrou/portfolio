@@ -20,7 +20,7 @@ On 18 August 2025, Jellyfin failed during startup on the Ubuntu host.
 |---|---|
 | Symptom | Jellyfin reported `Permission denied` when it tried to create `/config/log`. |
 | Diagnosis | The container ran as UID and GID `1000:1000`. The host directories mounted at `/config` and `/cache` belonged to `root:root` and had mode `0755`. Only the owner had write permission, so Jellyfin could read the configuration directory but could not create the log directory inside it. |
-| Proposed fix | Give the container user ownership of the two host directories dedicated to Jellyfin configuration and cache. The exact action taken is unconfirmed. |
+| Proposed fix | Give the container user ownership of the two host directories dedicated to Jellyfin configuration and cache. I don't have a record of the command used. |
 | Verification | Later application logs showed Jellyfin listening for connections and reporting `Startup complete`. |
 
 ## AdGuard backup timer

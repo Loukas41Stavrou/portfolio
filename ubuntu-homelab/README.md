@@ -1,6 +1,6 @@
 # Ubuntu home lab
 
-I run my applications on an Ubuntu server and keep DNS and WireGuard on a Raspberry Pi. That split matters at home. If I shut down the Ubuntu machine, my devices can still use AdGuard Home and I can still connect to the Pi from my phone.
+I run my applications on an Ubuntu server and keep DNS and WireGuard on a Raspberry Pi. If I shut down the Ubuntu machine, my devices can still use AdGuard Home and I can still connect to the Pi from my phone.
 
 ![Home network showing the Raspberry Pi and Ubuntu server](architecture/topology.svg)
 
@@ -22,6 +22,6 @@ On the Pi, I chose HaGeZi Multi PRO after comparing DNS blocklists. To check the
 
 A systemd timer backs up AdGuard every Sunday. I checked the SHA-256 checksum of the 29 November archive and could list its contents with `tar`. I still need to test a restore and check how the services recover after a controlled reboot. [Backup timer and script](docs/operations.md#adguard-backup-timer)
 
-One issue I ran into was Jellyfin failing to create `/config/log`. The host directory was owned by root, while the container ran as UID 1000. The incident notes include the permissions I found and the later log showing a successful startup. [Jellyfin troubleshooting](docs/operations.md#jellyfin-bind-mount-permissions)
+One issue I ran into was Jellyfin failing to create `/config/log`. The host directory was owned by root, while the container ran as UID 1000. A later Jellyfin log showed `Startup complete`. [Jellyfin troubleshooting](docs/operations.md#jellyfin-bind-mount-permissions)
 
 [Network diagram and configuration](architecture/topology.md) · [Service checks and screenshots from 1 December](evidence/2026-12-01.md)

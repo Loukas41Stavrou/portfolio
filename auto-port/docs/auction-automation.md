@@ -16,4 +16,4 @@ The Worker checks for expired listings at 17 minutes past each hour (`17 * * * *
 
 ![Catalogue admin inventory with expiry dates and Archived status labels on vehicle rows](../evidence/admin-inventory.png)
 
-The archive query was also checked in SQLite with four records. Only the one dated yesterday was archived. The ones dated today, tomorrow and with no date kept their status. Running the query again changed zero rows.
+In a SQLite check with four listings, the query archived yesterday's car and left three listings alone. Those had today’s date, tomorrow’s date or no expiry date. A second run changed zero rows.
